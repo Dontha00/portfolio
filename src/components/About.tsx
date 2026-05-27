@@ -7,7 +7,7 @@ const stats = [
     { value: "4+", label: "Years Experience" },
     { value: "2", label: "Companies" },
     { value: "3", label: "Domains" },
-    { value: "100+", label: "Test Suites Delivered" },
+    { value: "10+", label: "Test Suites Delivered" },
 ];
 
 export default function About() {
